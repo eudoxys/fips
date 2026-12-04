@@ -67,7 +67,8 @@ Update this file in the same PR that adds, moves, or deletes a file.
 | `.gitattributes` | | |
 | `.github/workflows/validate.yaml` | CI: pylint, pytest | |
 | `.github/workflows/deploy-pages.yaml` | CI: pdoc docs to GitHub Pages | |
-| `.github/workflows/approved-issue.yaml` | closes new contributors' PRs without an approved issue | |
+| `.github/workflows/approved-issue.yaml` | closes new contributors' PRs without an approved issue | `workflow_run` after the trigger below; runs from the default branch; never checks out PR code |
+| `.github/workflows/approved-issue-trigger.yaml` | starts the approved-issue check for each opened, reopened, or edited PR | `pull_request`, read-only, runs no PR code |
 | `.github/workflows/assign-issues.yaml` | assigns unassigned issues to the owner | |
 | `.github/check_manifest.py` | checks this file | |
 
